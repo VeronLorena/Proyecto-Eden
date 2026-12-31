@@ -1,56 +1,32 @@
--[Introduccion] -[Tecnologias_Automation] -[Herramientas_Necisito] -[Intalacion_de_Packages]
+# Primeros pasos con Cypress y Page Objects
 
-## Introcucion##
+Mi primer proyecto de automatización con Cypress, sobre un sitio real de venta de entradas. Lo uso como registro de cómo arranqué y de cómo fui ordenando el código.
 
-.
+## Qué pruebo
 
-## Tecnologias Automation
+- Que la home muestre los subtítulos "Buscar evento" y "Calendario de eventos".
+- Que el menú principal tenga todas sus secciones, en orden, recorriendo los botones con `.each()`.
 
-.Cypress ("https://docs.cypress.io/guides/overview/why-cypress")
-.Selenium
+## Cómo está armado
 
-## Herramientas Necesito
+- **Tests:** en `cypress/e2e/EDEN`.
+- **Page Objects:** en `cypress/Page` hay una clase por parte del sitio (home, header y evento), con los selectores separados de los tests.
+- **Ejemplos de Cypress:** las carpetas `1-getting-started` y `2-advanced-examples` son los ejemplos oficiales que trae Cypress, y los dejé como referencia.
 
-.NodeJs -https://nodejs.org/es/
--Descargar la version recomendada
--Realizar la instalacion
+## Cómo correrlo
 
-.Git -https://git-scm.com
--Descargar git para su sistma operativo
--Realizar la instalacion
+```bash
+npm install
+npx cypress open
+```
 
-.Vsc -https://gcode.visualstudio.com
--Descargar el software para su sistma operativo
+## Stack
 
-## Extensiones
+Cypress · JavaScript · Node.js
 
-.EsLint
-.Path Intellisense
-.Prettier
-.Cypress Snippets
-.Cypress Helper
-.Better Comments
-.Bracket Pair Colorized 2
-.GitLens
+## Qué aprendí
 
-## Instalacion de Packages
+Pasar de selectores escritos dentro de cada test a Page Objects reutilizables, y recorrer listas de elementos en vez de repetir una línea por botón. Ese orden es la base de mi proyecto con Cucumber, [cypressCucumberPil](https://github.com/VeronLorena/cypressCucumberPil).
 
--EJECUTAR COMANDO:
-."npm" -para instalar paquetes
-."npx" -para ejetura Cypress
-
-."npm init" -para crear el package.json por primera vez
-."npm install cypress" Intala cypress
-."npx cypress open" para abrir cypress
-
-## Configuracion
-
--Abrir git Bash o cmd
-
---Configuracion Global--
-.git config -- global user.name "nombreUsuario"
-.git config -- global user.name miEmail@domain.com
-
---Configuracion Local--
-.git config -- local user.name "nombreUsuario"
-.git config -- local user.name miEmail@domain.com
+---
+Hecho por [Lorena Verón](https://github.com/VeronLorena) · Analista QA Manual y Automation
